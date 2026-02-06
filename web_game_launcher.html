@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎮 Zen Samurai: Classroom Bushido - Play Now!</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            width: 100%;
+            text-align: center;
+        }
+        
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+        
+        .game-container {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+            margin-bottom: 2rem;
+        }
+        
+        .play-button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 20px 60px;
+            font-size: 24px;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            margin: 10px;
+        }
+        
+        .play-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+        
+        .play-button:active {
+            transform: translateY(0);
+        }
+        
+        .secondary-button {
+            background: #f8f9fa;
+            color: #667eea;
+            border: 2px solid #667eea;
+        }
+        
+        .instructions {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 10px;
+            padding: 20px;
+            margin-top: 2rem;
+            text-align: left;
+        }
+        
+        .instructions h3 {
+            margin-bottom: 15px;
+            color: #fff;
+        }
+        
+        .instructions ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .instructions li {
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        .instructions li:last-child {
+            border-bottom: none;
+        }
+        
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .feature-card {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+        
+        .feature-card h4 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+        
+        .status {
+            display: none;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .status.success {
+            background: #4caf50;
+            display: block;
+        }
+        
+        .status.error {
+            background: #f44336;
+            display: block;
+        }
+        
+        .status.info {
+            background: #2196f3;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🥋 Zen Samurai: Classroom Bushido</h1>
+        <p class="subtitle">High-Performance 120 FPS Fighting Game</p>
+        
+        <div class="game-container">
+            <h2 style="color: #667eea; margin-bottom: 20px;">🎮 Launch Game</h2>
+            
+            <div id="status" class="status"></div>
+            
+            <button class="play-button" onclick="launchDesktopGame()">
+                🎮 PLAY NOW (Desktop)
+            </button>
+            
+            <button class="play-button secondary-button" onclick="openStreamlitLauncher()">
+                🌐 Advanced Launcher
+            </button>
+            
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h4>⚡ 120 FPS</h4>
+                    <p>Buttery smooth gameplay optimized for Apple Silicon</p>
+                </div>
+                <div class="feature-card">
+                    <h4>🥋 Combat System</h4>
+                    <p>Punch, kick, block, and throw mechanics</p>
+                </div>
+                <div class="feature-card">
+                    <h4>🤖 Smart AI</h4>
+                    <p>Challenging AI opponents with advanced pathfinding</p>
+                </div>
+                <div class="feature-card">
+                    <h4>🌸 2000+ Particles</h4>
+                    <p>Beautiful Sakura petal effects with lazy evaluation</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="instructions">
+            <h3>🎮 Controls</h3>
+            <div class="feature-grid">
+                <div>
+                    <strong>Movement:</strong>
+                    <ul>
+                        <li>← → / A D - Move Left/Right</li>
+                        <li>Space - Jump</li>
+                        <li>↓ / S - Crouch</li>
+                    </ul>
+                </div>
+                <div>
+                    <strong>Combat:</strong>
+                    <ul>
+                        <li>K - Punch</li>
+                        <li>L - Kick</li>
+                        <li>U - Block</li>
+                        <li>P - Throw</li>
+                    </ul>
+                </div>
+                <div>
+                    <strong>Interface:</strong>
+                    <ul>
+                        <li>F1 - Performance Dashboard</li>
+                        <li>F2 - Stress Test (5 AI + 2000 particles)</li>
+                        <li>F3 - Hitbox Viewer</li>
+                        <li>ESC - Exit</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        function showStatus(message, type) {
+            const status = document.getElementById('status');
+            status.textContent = message;
+            status.className = 'status ' + type;
+            setTimeout(() => {
+                status.style.display = 'none';
+            }, 5000);
+        }
+        
+        async function launchDesktopGame() {
+            showStatus('🎮 Launching game... Check your screen for the game window!', 'info');
+            
+            try {
+                const response = await fetch('http://localhost:5000/launch-game', {
+                    method: 'POST'
+                });
+                
+                if (response.ok) {
+                    const result = await response.json();
+                    showStatus('✅ ' + result.message, 'success');
+                } else {
+                    throw new Error('Failed to launch game');
+                }
+            } catch (error) {
+                showStatus('⚠️ Could not connect to game server. Try launching from terminal: cd ~/Downloads/LeadGenArchitect/SebastianAI.app/Contents/Resources && python3 pygame_fighting_game.py', 'error');
+            }
+        }
+        
+        function openStreamlitLauncher() {
+            window.open('http://localhost:8501', '_blank');
+        }
+    </script>
+</body>
+</html>

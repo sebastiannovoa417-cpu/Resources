@@ -1,0 +1,145 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║           🎮 ZEN SAMURAI: CLASSROOM BUSHIDO - QUICK START GUIDE           ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ LAUNCHING THE GAME
+└─────────────────────────────────────────────────────────────────────────────┘
+
+Method 1: Double-click the app
+  • Go to ~/Downloads/LeadGenArchitect/
+  • Double-click "SebastianAI.app"
+
+Method 2: Terminal
+  • cd ~/Downloads/LeadGenArchitect/SebastianAI.app/Contents/Resources
+  • python3 run_game.py
+
+Method 3: Direct game run
+  • cd ~/Downloads/LeadGenArchitect/SebastianAI.app/Contents/Resources
+  • python3 pygame_fighting_game.py
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ GAME CONTROLS
+└─────────────────────────────────────────────────────────────────────────────┘
+
+MOVEMENT:
+  • Arrow Keys or WASD        → Move left/right
+  • Space                     → Jump
+  • Down Arrow               → Crouch / Fall through platform
+
+COMBAT:
+  • K                        → Punch / Close-range attack
+  • L                        → Kick / Far-range attack
+  • U                        → Block
+  • P (with object nearby)   → Throw object
+
+UI:
+  • F1                       → Toggle Performance Dashboard
+  • F2                       → Stress Test Mode (5 AI + 2000 petals)
+  • F3                       → Toggle Hitbox Viewer (debug)
+  • ESC                      → Exit Game
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ PERFORMANCE FEATURES
+└─────────────────────────────────────────────────────────────────────────────┘
+
+★ 120 FPS Optimized
+  → Sub-interpreter parallelism for network I/O
+  → Lazy evaluation particle system (generator-based)
+  → Incremental GC scheduling (0.4ms budget)
+  → Memory optimization via __slots__
+  → Collision detection caching
+
+★ Real-time Performance Dashboard (F1)
+  → FPS counter
+  → Frame time display
+  → Particle count
+  → Memory usage
+  → GC trigger detection
+  → Stress test pass/fail status
+
+★ Stress Test Mode (F2)
+  → 5 AI Samurais spawn simultaneously
+  → 2000 Sakura petals burst in particle storm
+  → Real-time frame-time validation (<8.3ms target)
+  → Dashboard shows PASS/FAIL with failure count
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ TROUBLESHOOTING
+└─────────────────────────────────────────────────────────────────────────────┘
+
+Issue: "Python not found"
+  → Install Python 3: brew install python3
+  → Verify: python3 --version
+
+Issue: "Module pygame not found"
+  → Install pygame: python3 -m pip install pygame
+  → Or use launcher: python3 run_game.py
+
+Issue: Game runs slowly
+  → Install numba for 10-100x speedup: pip install numba
+  → Close other applications
+  → Reduce particle count (F2 stress test uses 2000)
+
+Issue: Assets not found
+  → Game will use placeholder images
+  → Add PNG files to Resources folder for custom visuals
+
+Issue: Can't run from app bundle
+  → Right-click app → Open (to bypass security)
+  → Or run from terminal (see Method 2/3 above)
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ SYSTEM REQUIREMENTS
+└─────────────────────────────────────────────────────────────────────────────┘
+
+Minimum:
+  • macOS 13.0+
+  • Python 3.9+
+  • 2GB RAM
+  • 100MB free disk space
+
+Recommended:
+  • macOS 14.0+ (Sonoma) or newer
+  • M1/M2/M3 Apple Silicon
+  • Python 3.11+
+  • 4GB RAM
+  • Numba installed for JIT compilation
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ ADVANCED OPTIONS
+└─────────────────────────────────────────────────────────────────────────────┘
+
+Enable JIT Compilation (10-100x speedup):
+  python3 -m pip install numba
+
+Run with PyPy interpreter (3-5x speedup):
+  brew install pypy3
+  pypy3 pygame_fighting_game.py
+
+View console output during game:
+  python3 run_game.py
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ ADDITIONAL INFORMATION
+└─────────────────────────────────────────────────────────────────────────────┘
+
+Documentation:
+  • STRESS_TEST_IMPLEMENTATION.md     → Stress test details
+  • ADVANCED_OPTIMIZATIONS_SUMMARY.md → Performance optimizations
+  • PERFORMANCE_OPTIMIZATION_GUIDE.md → Technical deep-dive
+
+Support:
+  • Check QUICK_START_GUIDE.txt for common issues
+  • Run from terminal to see error messages
+  • Verify all dependencies are installed
+
+Game Files:
+  • pygame_fighting_game.py    → Main game engine
+  • run_game.py                → Launcher with dependency check
+  • requirements.txt           → Package dependencies
+  • Assets (*.png)             → Game graphics (optional)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Happy playing! 🎮✨
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

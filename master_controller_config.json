@@ -1,0 +1,8 @@
+{
+    "SEBASTIAN_BALANCE": {
+        "player_damage": 15,
+        "ai_damage": 5,
+        "target_fps": 120,
+        "delta_time_precision": "perf_counter"
+    }
+}

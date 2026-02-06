@@ -1,0 +1,99 @@
+🎨 CLASSROOM FIGHT - ITCH.IO QUICK START GUIDE
+═══════════════════════════════════════════════════════════════
+
+📥 STEP 1: DOWNLOAD FREE PIXEL ART (5 minutes)
+───────────────────────────────────────────────
+
+Go to: https://itch.io/game-assets/tag-lpc
+
+Search "free LPC character" and pick ANY of these:
+  ✓ LPC Character Generator (most popular)
+  ✓ Free Character Pack by OpenGameArt
+  ✓ Humanoid Pixel Sprite (any color/style)
+
+Download the ZIP and extract to ~/Downloads/
+
+
+📏 STEP 2: RESIZE USING SCRIPT (1 command)
+───────────────────────────────────────────
+
+# Make script executable
+chmod +x /Users/Sebastian/Downloads/LeadGenArchitect/SebastianAI.app/Contents/Resources/setup_itch_assets.sh
+
+# Simple example - resize 2 character sprites to 64x128:
+cd /Users/Sebastian/Downloads/LeadGenArchitect/SebastianAI.app/Contents/Resources
+
+# If you have images, run:
+./setup_itch_assets.sh ~/Downloads/my_background.png ~/Downloads/my_player.png ~/Downloads/my_enemy.png ~/Downloads/poster.png ~/Downloads/chalkboard.png ~/Downloads/desk.png ~/Downloads/teacher_desk.png
+
+# Or just do it manually with ImageMagick (if installed):
+convert ~/Downloads/classroom.png -resize 1000x600! assets/background.png
+convert ~/Downloads/student.png -transparent white -resize 64x128! assets/player.png
+convert ~/Downloads/bully.png -transparent white -resize 64x128! assets/enemy.png
+
+
+🎮 STEP 3: RUN GAME
+───────────────────
+
+cd /Users/Sebastian/Downloads/LeadGenArchitect/SebastianAI.app/Contents/Resources
+python3 pygame_fighting_game.py
+
+→ Game automatically loads your real pixel art! 🎉
+
+
+💡 QUICK ASSET FINDING
+──────────────────────
+
+CLASSROOM BACKGROUNDS:
+  https://itch.io/game-assets/tag-classroom
+  https://itch.io/game-assets/tag-indoor
+
+CHARACTER SPRITES:
+  https://itch.io/game-assets/tag-lpc (best option)
+  https://itch.io/game-assets/tag-character
+  Search: "free humanoid sprite" OR "free character 64x128"
+
+FURNITURE/DECORATIONS:
+  https://itch.io/game-assets/tag-furniture
+  Search: "pixel desk" OR "classroom furniture"
+
+POSTERS/DECORATIONS:
+  https://itch.io/game-assets/tag-decoration
+  Search: "pixel poster"
+
+
+⚡ ULTRA-QUICK COMMAND (If you're impatient)
+─────────────────────────────────────────────
+
+# Install ImageMagick if needed:
+brew install imagemagick
+
+# Then just paste this after downloading images:
+convert ~/Downloads/my_bg.png -resize 1000x600! ~/Desktop/bg_resized.png
+convert ~/Downloads/my_player.png -transparent white -resize 64x128! ~/Desktop/player_resized.png
+
+# Copy to game assets folder:
+cp ~/Desktop/bg_resized.png /Users/Sebastian/Downloads/LeadGenArchitect/SebastianAI.app/Contents/Resources/assets/background.png
+cp ~/Desktop/player_resized.png /Users/Sebastian/Downloads/LeadGenArchitect/SebastianAI.app/Contents/Resources/assets/player.png
+
+# Play!
+cd /Users/Sebastian/Downloads/LeadGenArchitect/SebastianAI.app/Contents/Resources && python3 pygame_fighting_game.py
+
+
+📋 CHECKLIST
+────────────
+
+□ Downloaded pixel art from Itch.io
+□ Saved files to ~/Downloads/ or accessible folder
+□ Resized using script or manual ImageMagick commands
+□ Placed 7 PNG files in assets/ folder:
+    □ background.png (1000×600)
+    □ player.png (64×128)
+    □ enemy.png (64×128)
+    □ poster.png (80×50)
+    □ chalkboard.png (200×90)
+    □ student_desk.png (70×30)
+    □ teacher_desk.png (90×40)
+□ Ran game and saw real pixel art!
+
+═══════════════════════════════════════════════════════════════

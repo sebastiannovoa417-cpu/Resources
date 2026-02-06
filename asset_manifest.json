@@ -1,0 +1,123 @@
+{
+    "manifest_version": "1.0.0",
+    "assets": {
+        "characters": {
+            "player": {
+                "filename": "player.png",
+                "url": "https://example.com/assets/player.png",
+                "size_bytes": 65536,
+                "format": "PNG",
+                "width": 64,
+                "height": 128,
+                "requires_alpha": true,
+                "type": "sprite",
+                "critical": true,
+                "fallback": null,
+                "checksum": "4fa7c24258c17887d36e1446554364a5a28dabb6c1c5d50c9b2b682a1db164cc"
+            },
+            "enemy": {
+                "filename": "enemy.png",
+                "url": "https://example.com/assets/enemy.png",
+                "size_bytes": 65536,
+                "format": "PNG",
+                "width": 64,
+                "height": 128,
+                "requires_alpha": true,
+                "type": "sprite",
+                "critical": true,
+                "fallback": null,
+                "checksum": "4fa7c24258c17887d36e1446554364a5a28dabb6c1c5d50c9b2b682a1db164cc"
+            }
+        },
+        "environments": {
+            "background": {
+                "filename": "background.png",
+                "url": "https://example.com/assets/background.png",
+                "size_bytes": 2400000,
+                "format": "PNG",
+                "width": 1000,
+                "height": 600,
+                "requires_alpha": false,
+                "type": "environment",
+                "critical": true,
+                "fallback": null,
+                "checksum": "f0dfb84b1e1729a8b0f802bef99415cb5412042cd32aa3330606c011ca6772a9"
+            }
+        },
+        "props": {
+            "desk": {
+                "filename": "desk.png",
+                "url": "https://example.com/assets/desk.png",
+                "size_bytes": 16384,
+                "format": "PNG",
+                "width": 70,
+                "height": 30,
+                "requires_alpha": true,
+                "type": "prop",
+                "critical": false,
+                "fallback": null,
+                "checksum": "9f7a53f62910c7893cc9ff65bef9f5db76882030fbe1551864c20bf328e64d14"
+            },
+            "poster": {
+                "filename": "poster.png",
+                "url": "https://example.com/assets/poster.png",
+                "size_bytes": 20480,
+                "format": "PNG",
+                "width": 80,
+                "height": 50,
+                "requires_alpha": true,
+                "type": "prop",
+                "critical": false,
+                "fallback": null,
+                "checksum": "445c3a6b36819543155bf115b497073694147577b150751d43f1566448b675d9"
+            },
+            "chalkboard": {
+                "filename": "chalkboard.png",
+                "url": "https://example.com/assets/chalkboard.png",
+                "size_bytes": 36864,
+                "format": "PNG",
+                "width": 200,
+                "height": 90,
+                "requires_alpha": true,
+                "type": "prop",
+                "critical": false,
+                "fallback": null,
+                "checksum": "ee312d26b219e85192aa1f1b1bbd92d6ee23f64d4210696a610e4ad5001acf91"
+            },
+            "teacher_desk": {
+                "filename": "teacher_desk.png",
+                "url": "https://example.com/assets/teacher_desk.png",
+                "size_bytes": 16384,
+                "format": "PNG",
+                "width": 90,
+                "height": 40,
+                "requires_alpha": true,
+                "type": "prop",
+                "critical": false,
+                "fallback": null,
+                "checksum": "96ebd6835c80dcc17ee78ce54431482b87388e02f15398289e28b90ec09e129f"
+            }
+        }
+    },
+    "download_settings": {
+        "timeout_seconds": 30,
+        "max_retries": 3,
+        "retry_delay_seconds": 2,
+        "connection_pool_size": 4,
+        "chunk_size_bytes": 8192,
+        "max_concurrent_downloads": 3,
+        "verify_checksums": false
+    },
+    "system_settings": {
+        "cache_dir": ".asset_cache",
+        "max_cache_size_mb": 500,
+        "auto_cleanup_old_assets": true,
+        "thread_priority": "normal",
+        "background_loading": true,
+        "preload_critical_assets": true
+    },
+    "checksum_algorithm": "SHA256",
+    "checksummed_assets": 7,
+    "total_assets": 7,
+    "manifest_updated": true
+}

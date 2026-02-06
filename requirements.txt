@@ -1,0 +1,32 @@
+# ═══════════════════════════════════════════════════════════════════════════
+# Zen Samurai: Classroom Bushido - Game Requirements
+# ═══════════════════════════════════════════════════════════════════════════
+# Core game dependencies
+beautifulsoup4>=4.12.0
+requests>=2.31.0
+groq>=0.7.0
+streamlit>=1.28.0
+pygame>=2.5.0
+pillow>=10.0.0
+watchdog>=6.0.0
+flask>=3.0.0
+
+# ═══════════════════════════════════════════════════════════════════════════
+# Optional: JIT Acceleration (10-100x physics speedup)
+# ═══════════════════════════════════════════════════════════════════════════
+# Numba for numerical computation acceleration
+numba>=0.57.0
+llvmlite>=0.40.0
+
+numpy>=1.21.0              # Numerical arrays (required by numba)
+
+# ═══════════════════════════════════════════════════════════════════════════
+# ALTERNATIVE: If Numba fails, use PyPy interpreter instead
+# Install PyPy: brew install pypy3
+# Run game: pypy3 pygame_fighting_game.py
+# Expected speedup: 3-5x (vs. 10-100x with Numba)
+# ═══════════════════════════════════════════════════════════════════════════
+
+# Optional: Cython for additional speedup (advanced users)
+# Uncomment if you want to compile performance-critical sections
+# cython>=0.29.30

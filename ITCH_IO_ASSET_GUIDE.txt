@@ -1,0 +1,396 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║          CLASSROOM FIGHT - ITCH.IO ASSET CUSTOMIZATION GUIDE               ║
+║                    Free Pixel Art Creator Quick-Start                       ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+This guide explains how to adapt YOUR free pixel art from Itch.io to work
+perfectly with Classroom Fight. The game will AUTOMATICALLY scale and position
+your assets—you just need to follow these specifications.
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🎨 REQUIRED ASSETS (7 total)
+═══════════════════════════════════════════════════════════════════════════════
+
+1. BACKGROUND.PNG (Classroom Environment)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   Purpose:        Main classroom floor backdrop
+   Game Target:    Scaled to 1000×600 pixels at startup
+   Recommended:    Create or find 1000×600 or larger
+   Min Size:       800×480 (will scale up, may pixelate)
+   Max Size:       2000×1200 (will scale down cleanly)
+   Format:         PNG (recommended) or JPG
+   Transparency:   Not required (opaque backgrounds are fine)
+   
+   Example Sources:
+   • Itch.io: "classroom tileset", "school environment", "pixel room"
+   • OpenGameArt: "classroom background", "indoor tileset"
+   
+   Customization Tips:
+   - If your source is narrower/taller, the game will stretch it slightly
+   - Wider aspect ratios (16:9) work best
+   - Game handles both pixelated AND smooth art styles
+
+
+2. PLAYER.PNG (Humanoid Student Sprite)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   Purpose:        Player character (you control this)
+   Game Target:    Scaled to 64×128 pixels at startup
+   Recommended:    Create or find 64×128 or 128×256
+   Min Size:       32×64 (will scale up)
+   Max Size:       256×512 (will scale down)
+   Format:         PNG ONLY (requires transparency)
+   Transparency:   REQUIRED - character must have transparent background
+   
+   Example Sources:
+   • Itch.io: "free pixel character", "humanoid sprite", "player sprite"
+   • OpenGameArt: "LPC (Liberated Pixel Cup)", "character sprite"
+   
+   Customization Tips:
+   - MUST have transparent/alpha background (no solid color bg)
+   - 64×128 is ideal (matches target exactly, no scaling artifacts)
+   - 128×256 also works well (scales down cleanly to 64×128)
+   - Character should face RIGHT by default
+   - Include head, torso, arms, legs in humanoid shape
+   
+   Export Instructions (Aseprite/GIMP):
+   1. Create sprite with transparent layer
+   2. Export as PNG with transparency preserved
+   3. In GIMP: Layer → Transparency → Add Alpha Channel
+   4. In Aseprite: Select All → Copy → Paste as Sprite
+
+
+3. ENEMY.PNG (AI Opponent Sprite)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   Purpose:        AI opponent character (you fight this)
+   Game Target:    Scaled to 64×128 pixels at startup
+   Recommended:    Create or find 64×128 or 128×256
+   Min Size:       32×64 (will scale up)
+   Max Size:       256×512 (will scale down)
+   Format:         PNG ONLY (requires transparency)
+   Transparency:   REQUIRED - character must have transparent background
+   
+   Example Sources:
+   • Itch.io: "free pixel character", "bully sprite", "teacher sprite"
+   • OpenGameArt: "LPC character", "enemy sprite"
+   
+   Customization Tips:
+   - MUST have transparent/alpha background
+   - 64×128 is ideal, 128×256 also works
+   - Can be different style/color from PLAYER.PNG (e.g., teacher vs student)
+   - Character should face RIGHT by default
+   - Create your own or use a different LPC variant for uniqueness
+   
+   Export Instructions: (Same as PLAYER.PNG above)
+
+
+4. POSTER.PNG (WW2 Wall Decoration)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   Purpose:        Wall posters repeated across classroom
+   Game Target:    Scaled to 80×50 pixels, placed 6 times horizontally
+   Recommended:    Create or find 80×50 or 160×100
+   Min Size:       40×25 (will scale up)
+   Max Size:       320×200 (will scale down)
+   Format:         PNG or JPG
+   Transparency:   Not required (but nice to have)
+   
+   Example Sources:
+   • Itch.io: "pixel poster", "propaganda poster", "classroom poster"
+   • Create your own: Simple rectangle with design
+   
+   Customization Tips:
+   - Appears 6 times horizontally across top of classroom
+   - Can be any design (WW2, history, math formulas, etc.)
+   - Landscape orientation (80 wide × 50 tall)
+   - Design repeats, so consider tiling pattern
+
+
+5. CHALKBOARD.PNG (Classroom Blackboard)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   Purpose:        Chalkboard on right side of classroom
+   Game Target:    Scaled to 200×90 pixels
+   Recommended:    Create or find 200×90 or 400×180
+   Min Size:       100×45 (will scale up)
+   Max Size:       400×180 (ideal)
+   Format:         PNG or JPG
+   Transparency:   Not required
+   
+   Example Sources:
+   • Itch.io: "chalkboard sprite", "classroom furniture"
+   • OpenGameArt: "pixel furniture", "classroom decoration"
+   
+   Customization Tips:
+   - Portrait orientation (200 wide × 90 tall)
+   - Place on right side of room
+   - Can include chalk drawings or text
+   - Works as any classroom decoration (whiteboard, bulletin board, etc.)
+
+
+6. STUDENT_DESK.PNG (Student Desk - 10x)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   Purpose:        Student desks, placed 10 times in two rows
+   Game Target:    Scaled to 70×30 pixels each, 10 desks total
+   Recommended:    Create or find 70×30 or 140×60
+   Min Size:       35×15 (will scale up)
+   Max Size:       280×120 (will scale down)
+   Format:         PNG or JPG
+   Transparency:   Not required
+   
+   Example Sources:
+   • Itch.io: "pixel desk", "furniture sprite", "classroom desk"
+   • OpenGameArt: "classroom furniture"
+   
+   Customization Tips:
+   - Landscape orientation (70 wide × 30 tall)
+   - Shows 10 copies of the SAME desk image
+   - Arranged in 2 rows of 5 across classroom floor
+   - Simple rectangular desk is fine
+   - Game places them automatically
+
+
+7. TEACHER_DESK.PNG (Teacher's Desk)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   Purpose:        Large desk at front of classroom
+   Game Target:    Scaled to 90×40 pixels
+   Recommended:    Create or find 90×40 or 180×80
+   Min Size:       45×20 (will scale up)
+   Max Size:       360×160 (will scale down)
+   Format:         PNG or JPG
+   Transparency:   Not required
+   
+   Example Sources:
+   • Itch.io: "pixel desk", "teacher furniture", "classroom furniture"
+   • OpenGameArt: "desk sprite"
+   
+   Customization Tips:
+   - Landscape orientation (90 wide × 40 tall)
+   - Larger than student desks
+   - Placed once at front-left of classroom
+   - Can include details (books, computer, etc.)
+
+═══════════════════════════════════════════════════════════════════════════════
+
+📐 TECHNICAL SPECIFICATIONS FOR CREATORS
+═══════════════════════════════════════════════════════════════════════════════
+
+SCALING BEHAVIOR:
+• All images are scaled ONCE at game startup (not per-frame)
+• pygame.transform.scale() is used (bicubic interpolation)
+• Larger source → Smaller target: Scales down cleanly ✅
+• Smaller source → Larger target: Pixelation may occur ⚠️
+
+RECOMMENDED SOURCE SIZES (exact match = best quality):
+  Asset              Target Size    Ideal Source      Alternative
+  ─────────────────────────────────────────────────────────────
+  background.png     1000×600       1000×600          2000×1200
+  player.png         64×128         64×128            128×256
+  enemy.png          64×128         64×128            128×256
+  poster.png         80×50          80×50             160×100
+  chalkboard.png     200×90         200×90            400×180
+  student_desk.png   70×30          70×30             140×60
+  teacher_desk.png   90×40          90×40             180×80
+
+TRANSPARENCY REQUIREMENTS:
+• CRITICAL for: player.png, enemy.png
+• Optional for: poster.png (looks better with transparency)
+• Not needed: background.png, chalkboard.png, desks
+
+PNG EXPORT SETTINGS (All Platforms):
+┌─────────────────────────────────────────┐
+│ Format:           PNG-24 or PNG-32      │
+│ Interlace:        None (Adam7 disabled) │
+│ Compression:      9 (maximum)           │
+│ Bit Depth:        24-bit RGB or 32-bit  │
+│ Color Space:      sRGB                  │
+│ Metadata:         Can remove to save    │
+│ Alpha Channel:    Yes (if transparency) │
+└─────────────────────────────────────────┘
+
+ASPECT RATIOS (for reference):
+  background.png:  1.67:1 (landscape)
+  player/enemy:    1:2 (portrait, humanoid)
+  poster:          1.6:1 (landscape)
+  chalkboard:      2.2:1 (landscape)
+  desks:           2.3:1 (landscape)
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🎯 QUALITY TIER RECOMMENDATIONS
+═══════════════════════════════════════════════════════════════════════════════
+
+BEGINNER TIER:
+├─ Use generic Itch.io packs (e.g., "Basic Classroom Set")
+├─ Find pre-made 64×128 character sprites
+├─ Accept simple colored rectangles for decorations
+└─ Focus on playable game first
+
+INTERMEDIATE TIER:
+├─ Mix sources (characters from one pack, bg from another)
+├─ Commission small assets ($50-200 range)
+├─ Use GIMP/Aseprite to resize/crop to exact dimensions
+├─ Ensure all character sprites have transparency
+└─ Test in-game before publishing
+
+ADVANCED TIER:
+├─ Create all assets from scratch (Aseprite, Piskel)
+├─ Match art style across all assets
+├─ Hand-optimize sprite scaling
+├─ Add animation frames (game doesn't use yet, future-proofing)
+└─ Publish as complete asset pack on Itch.io
+
+═══════════════════════════════════════════════════════════════════════════════
+
+✅ VERIFICATION CHECKLIST (Before Adding to Game)
+═══════════════════════════════════════════════════════════════════════════════
+
+For each asset file:
+
+□ Filename matches EXACTLY (case-sensitive):
+  - background.png
+  - player.png
+  - enemy.png
+  - poster.png
+  - chalkboard.png
+  - student_desk.png
+  - teacher_desk.png
+
+□ File format is PNG (or JPG for non-transparent)
+
+□ For character sprites (player.png, enemy.png):
+  ✓ Background is TRANSPARENT (not white/solid color)
+  ✓ Character is centered in image
+  ✓ Size is 64×128 or 128×256
+  ✓ Character faces RIGHT
+
+□ For decoration assets:
+  ✓ Size is at least 50% of target (better quality if larger)
+  ✓ Aspect ratio is roughly correct (won't look stretched)
+
+□ File location is correct:
+  /path/to/game/assets/
+  └─ background.png
+  └─ player.png
+  └─ enemy.png
+  └─ poster.png
+  └─ chalkboard.png
+  └─ student_desk.png
+  └─ teacher_desk.png
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🔗 RECOMMENDED FREE ASSET SOURCES
+═══════════════════════════════════════════════════════════════════════════════
+
+ITCH.IO SEARCH TERMS:
+  "free pixel classroom"          (complete packs)
+  "free pixel character 64x128"   (exact-size characters)
+  "free LPC character"            (modular character bases)
+  "free pixel tileset"            (backgrounds & decorations)
+  "free pixel furniture"          (desks & props)
+
+SPECIFIC RECOMMENDED PACKS:
+  • LPC (Liberated Pixel Cup)     → Humanoid characters, free & modular
+  • OpenGameArt.org Commons       → Thousands of free assets
+  • Itch.io "Free Game Assets"    → Curated packs under Creative Commons
+  • Pixelated.net                 → User-created pixel art collections
+
+LICENSES TO LOOK FOR:
+  ✓ Creative Commons 0 (CC0)      → Use freely, no attribution needed
+  ✓ CC-BY (Attribution)            → Use freely + credit creator
+  ✓ CC-BY-SA                       → Use freely + credit + share-alike
+  ✗ All Rights Reserved            → Contact creator first
+
+═══════════════════════════════════════════════════════════════════════════════
+
+📝 EXAMPLE: How to Customize an Itch.io Asset Pack
+═══════════════════════════════════════════════════════════════════════════════
+
+SCENARIO: You found a pixel character pack with multiple sprites.
+
+STEPS:
+1. Download the "LPC Character Generator" from Itch.io
+2. Pick or generate a male student character (64×128)
+3. Export as "player.png"
+4. Pick or generate a female bully character (64×128)
+5. Export as "enemy.png"
+6. Find a "Classroom Tileset" pack
+7. Extract the background image, scale to 1000×600, save as "background.png"
+8. Extract a desk sprite, scale to 70×30, save as "student_desk.png"
+9. Extract a teacher desk, scale to 90×40, save as "teacher_desk.png"
+10. Find or create a poster image, scale to 80×50, save as "poster.png"
+11. Find or create a chalkboard, scale to 200×90, save as "chalkboard.png"
+12. Place all 7 PNGs in: /assets/
+13. Launch game → Assets load automatically!
+
+═══════════════════════════════════════════════════════════════════════════════
+
+❓ TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════════════════════
+
+Q: "My character looks stretched"
+A: Check aspect ratio. If 64×128, it's correct. If source was 128×64 (flipped),
+   it will appear stretched. Re-check dimensions before saving.
+
+Q: "My character has a white background"
+A: Character must have TRANSPARENT background (PNG with alpha channel).
+   In GIMP: Select by Color (white) → Delete → Export as PNG.
+   In Aseprite: Already has transparency by default, just export PNG.
+
+Q: "Game crashes when I add the image"
+A: Check file naming (exact match), format (PNG for transparency), and that
+   the assets folder exists. Game won't crash—it gracefully falls back to
+   colored rectangles if anything is wrong.
+
+Q: "Image looks pixelated/blurry"
+A: Source size is too small. If target is 64×128, use source of 64×128 or
+   larger (128×256 is ideal). Game scales using pixel interpolation which
+   works best when scaling DOWN, not UP.
+
+Q: "How do I make my character face LEFT?"
+A: Game handles this automatically with pygame.transform.flip(). Just ensure
+   character faces RIGHT in source image.
+
+═══════════════════════════════════════════════════════════════════════════════
+
+💡 PRO TIPS FOR BEST RESULTS
+═══════════════════════════════════════════════════════════════════════════════
+
+1. MATCH THE STYLE
+   If background is cartoony, make characters match. If detailed, characters
+   should match. Mismatched styles look jarring.
+
+2. USE CONSISTENT COLORS
+   Classroom colors should complement character colors. Avoid clashing hues.
+
+3. TEST IN-GAME IMMEDIATELY
+   After adding assets, run the game. See if spacing/sizes feel right visually.
+
+4. OPTIMIZE FILE SIZES
+   PNGs can be large. Use tools like TinyPNG.com (free) to compress without
+   losing quality. This helps if you're publishing on Itch.io.
+
+5. FUTURE-PROOF WITH LAYERS
+   If using Aseprite/GIMP, keep layered source files (.aseprite, .xcf).
+   Makes it easy to tweak later without re-creating from scratch.
+
+6. BACKUP YOUR SOURCE
+   Always keep original high-res source files. Can't re-scale up without
+   quality loss.
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🚀 NEXT STEPS
+═══════════════════════════════════════════════════════════════════════════════
+
+1. Find or create the 7 required assets
+2. Size them to recommended dimensions
+3. Save as PNG in /assets/ folder with exact filenames
+4. Run the game—assets load automatically
+5. Play and enjoy! 🎮
+
+For questions or issues, refer to ASSET_README.txt or the game source code
+comments.
+
+═══════════════════════════════════════════════════════════════════════════════
+Last Updated: February 4, 2026
+Classroom Fight - 2D Pygame Fighting Game
